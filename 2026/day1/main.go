@@ -56,7 +56,7 @@ func main() {
 	}
 
 	sort.Slice(col, func(i, j int) bool {
-		return col[i].B > col[j].B
+		return col[i].B < col[j].B // for star 2 just flip the comparitor
 	})
 
 	tot := 1 
